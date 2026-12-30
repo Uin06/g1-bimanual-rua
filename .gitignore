@@ -1,0 +1,21 @@
+# Python bytecode & caches
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+
+# Raw live-session dumps, depth arrays, and temporary scratch outputs
+outputs/runs/
+*.npy
+*.log
+*.tmp
+*.swp
+.DS_Store
+Thumbs.db
+
+# Never commit credentials or environment secrets
+.env
+*.pem
+*.key
+*askpass*
+*secret*

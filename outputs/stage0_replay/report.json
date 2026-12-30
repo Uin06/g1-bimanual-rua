@@ -1,0 +1,124 @@
+{
+  "all_gates_passed": true,
+  "gates": {
+    "231739_vis_active_det_ge_95pct": true,
+    "001440_vis_active_det_ge_95pct": true,
+    "231739_seated_detected": true,
+    "231739_no_false_pullout": true,
+    "001440_seated_detected": true,
+    "001440_pullout_detected": true,
+    "235256_slip_detected": true,
+    "235256_jam_detected": true,
+    "235256_no_false_seated": true
+  },
+  "episodes": {
+    "teleop_ep_20261229_231739": {
+      "episode": "teleop_ep_20261229_231739",
+      "steps": 654,
+      "duration_s": 36.64,
+      "peak_r_idx_g": 2166.0,
+      "peak_f_push_R_n": 21.61,
+      "max_axial_advance_mm": 81.91,
+      "vis_total_frames": 316,
+      "vis_ok_frames": 294,
+      "vis_det_rate": 0.9304,
+      "vis_active_total_frames": 294,
+      "vis_active_ok_frames": 294,
+      "vis_active_det_rate": 1.0,
+      "bottom_crop_frames": 316,
+      "seated_flush_seen": true,
+      "head_det_rate": 0.9091,
+      "head_top_crop_frames": 33,
+      "visual_phase_counts": {
+        "NO_TARGET": 22,
+        "APPROACH": 30,
+        "PARTIAL_INSERT": 164,
+        "SEATED_FLUSH": 100
+      },
+      "force_state_counts": {
+        "FREE_SPACE": 389,
+        "CONTACT_PUSHING": 101,
+        "SEATED": 164
+      },
+      "first_state_t_s": {
+        "FREE_SPACE": 0.09,
+        "CONTACT_PUSHING": 21.78,
+        "SEATED": 27.53
+      },
+      "strip_path": "D:\\Antigravity\\g1_rua\\outputs\\stage0_replay\\teleop_ep_20261229_231739_strip.jpg"
+    },
+    "teleop_ep_20261230_001440": {
+      "episode": "teleop_ep_20261230_001440",
+      "steps": 1246,
+      "duration_s": 67.39,
+      "peak_r_idx_g": 1856.0,
+      "peak_f_push_R_n": 31.38,
+      "max_axial_advance_mm": 80.46,
+      "vis_total_frames": 580,
+      "vis_ok_frames": 580,
+      "vis_det_rate": 1.0,
+      "vis_active_total_frames": 580,
+      "vis_active_ok_frames": 580,
+      "vis_active_det_rate": 1.0,
+      "bottom_crop_frames": 284,
+      "seated_flush_seen": true,
+      "head_det_rate": 0.9206,
+      "head_top_crop_frames": 10,
+      "visual_phase_counts": {
+        "APPROACH": 171,
+        "PARTIAL_INSERT": 164,
+        "SEATED_FLUSH": 245
+      },
+      "force_state_counts": {
+        "FREE_SPACE": 614,
+        "CONTACT_PUSHING": 314,
+        "SEATED": 29,
+        "PULLOUT_WARNING": 289
+      },
+      "first_state_t_s": {
+        "FREE_SPACE": 0.08,
+        "CONTACT_PUSHING": 33.3,
+        "SEATED": 50.36,
+        "PULLOUT_WARNING": 51.92
+      },
+      "strip_path": "D:\\Antigravity\\g1_rua\\outputs\\stage0_replay\\teleop_ep_20261230_001440_strip.jpg"
+    },
+    "teleop_ep_20261229_235256": {
+      "episode": "teleop_ep_20261229_235256",
+      "steps": 673,
+      "duration_s": 35.38,
+      "peak_r_idx_g": 2423.0,
+      "peak_f_push_R_n": 24.67,
+      "max_axial_advance_mm": 65.91,
+      "vis_total_frames": 329,
+      "vis_ok_frames": 308,
+      "vis_det_rate": 0.9362,
+      "vis_active_total_frames": 329,
+      "vis_active_ok_frames": 308,
+      "vis_active_det_rate": 0.9362,
+      "bottom_crop_frames": 321,
+      "seated_flush_seen": true,
+      "head_det_rate": 1.0,
+      "head_top_crop_frames": 34,
+      "visual_phase_counts": {
+        "PARTIAL_INSERT": 227,
+        "SEATED_FLUSH": 75,
+        "APPROACH": 6,
+        "NO_TARGET": 21
+      },
+      "force_state_counts": {
+        "FREE_SPACE": 308,
+        "CONTACT_PUSHING": 125,
+        "SLIP_WARNING": 32,
+        "JAM_HARD_CONTACT": 208
+      },
+      "first_state_t_s": {
+        "FREE_SPACE": 0.08,
+        "CONTACT_PUSHING": 16.25,
+        "SLIP_WARNING": 21.36,
+        "JAM_HARD_CONTACT": 24.39
+      },
+      "strip_path": "D:\\Antigravity\\g1_rua\\outputs\\stage0_replay\\teleop_ep_20261229_235256_strip.jpg"
+    }
+  }
+}
