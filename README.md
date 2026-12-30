@@ -2,7 +2,11 @@
 
 A safety-first **Robot-Use Agent (RUA)** and automated visual pre-alignment toolkit for bimanual connector insertion on a **Unitree G1-29 EDU** humanoid robot equipped with dual **Inspire RH56DFQ** dexterous hands.
 
-Built as a standalone companion module (`g1_rua/`) alongside the existing Dual-G1 Leader–Follower VLA data-collection stack (`g1_auto_grasp/`), this repository covers:
+> **Main VLA Project Repository**:
+> The Dual-G1 / exoskeleton teleoperation, PC2 onboard C++/Python bridges, and 3-view `g1_exo_teleop_v1` data-collection platform live in the companion repository:
+> **[Uin06/g1-bimanual-vla](https://github.com/Uin06/g1-bimanual-vla)**
+
+Built as a standalone companion module (`g1_rua/`) alongside the main VLA data-collection stack (`g1_auto_grasp/`), this repository covers:
 
 - **Offline RUA safety & force-observation stack** (28 cm held-object collision envelope, velocity/step clamps, zero-release bridge, contact/jam/slip state observer, 9/9 replay gates).
 - **Two unattended visual pre-alignment pipelines** from `READY_ARM_14` with domain randomization (`±pos mm / ±ang deg`):
